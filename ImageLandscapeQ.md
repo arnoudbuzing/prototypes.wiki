@@ -1,0 +1,1 @@
+### Test if an image is in a landscape orientation
