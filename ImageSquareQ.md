@@ -1,1 +1,1 @@
-### Test if an image is square
+# ImageSquareQ
