@@ -1,3 +1,7 @@
+[`CreateWikiDocumentation`](CreateWikiDocumentation)
+
+CreateWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
+
 [`DatasetImport`](DatasetImport)
 
 DatasetImport[file, ...] evaluates as Dataset[Import[ file, ...]]
