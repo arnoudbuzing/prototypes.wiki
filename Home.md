@@ -1,1 +1,1 @@
-Welcome to the sugar wiki!
+[ImageSquareQ](ImageSquareQ)
