@@ -1,3 +1,76 @@
-[`ImageSquareQ`](ImageSquareQ): 
+[`DatasetImport`](DatasetImport)
 
-`ImageStrictlyPortraitQ[image]` returns True if the image width is equal to the image height
+DatasetImport[file, ...] evaluates as Dataset[Import[ file, ...]]
+
+[`DatasetImportFiles`](DatasetImportFiles)
+
+DatasetImportFiles[files, ...] evaluates as Map[Dataset, ImportFiles[files, ...]]
+
+[`DatasetMap`](DatasetMap)
+
+DatasetMap[func, expr] evaluates as Dataset[AssociationMap[func, expr]]
+
+[`DirectoryByteCount`](DirectoryByteCount)
+
+DirectoryByteCount[dir] returns the byte count for directory 'dir'
+
+[`DirectorySize`](DirectorySize)
+
+DirectorySize[dir] returns the byte count for 'dir' as a quantity
+
+[`GetFiles`](GetFiles)
+
+GetFiles[files] evaluates as Map[Get, files]
+
+[`ImageLandscapeQ`](ImageLandscapeQ)
+
+ImageStrictlyPortraitQ[image] returns True if the image width is greater than or equal to the image height
+
+[`ImagePortraitQ`](ImagePortraitQ)
+
+ImageStrictlyPortraitQ[image] returns True if the image width is less than or equal to the image height
+
+[`ImageSquareQ`](ImageSquareQ)
+
+ImageStrictlyPortraitQ[image] returns True if the image width is equal to the image height
+
+[`ImageStrictlyLandscapeQ`](ImageStrictlyLandscapeQ)
+
+ImageStrictlyPortraitQ[image] returns True if the image width is greater than the image height
+
+[`ImageStrictlyPortraitQ`](ImageStrictlyPortraitQ)
+
+ImageStrictlyPortraitQ[image] returns True if the image width is less than the image height
+
+[`ImportDirectory`](ImportDirectory)
+
+ImportDirectory[dir] imports all files in 'dir'. ImportDirectory[dir,patt] imports all files that match string pattern 'patt'
+
+[`ImportFiles`](ImportFiles)
+
+ImportFiles[files, ...] evaluates as Map[Import, files]
+
+[`InformationDataset`](InformationDataset)
+
+InformationDataset[ pattern ] gives usage information for functions matching the string pattern
+
+[`RandomGeoPosition`](RandomGeoPosition)
+
+RandomGeoPosition[] picks a random geo position
+
+[`SystemStringOpen`](SystemStringOpen)
+
+SystemStringOpen[string] determines the file format for 'string' and opens it with the default application
+
+[`$ExtensionToFormat`]($ExtensionToFormat)
+
+$ExtensionToFormat associates file extensions with their format name
+
+[`$FormatToExtension`]($FormatToExtension)
+
+$FormatToExtension associates a file format with its list of supported file extensions
+
+[`$InputDirectoryName`]($InputDirectoryName)
+
+$InputDirectoryName is the directory name for the current value of $InputFileName
+
