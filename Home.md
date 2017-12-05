@@ -2,6 +2,14 @@
 
 AlphaChannelQ[image] returns True if the image has an alpha channel
 
+[`BuildPaclet`](BuildPaclet)
+
+BuildPaclet[directory,context] builds a new version of the paclet in directory
+
+[`BuildWikiDocumentation`](BuildWikiDocumentation)
+
+BuildWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
+
 [`CreateWikiDocumentation`](CreateWikiDocumentation)
 
 CreateWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
@@ -65,6 +73,10 @@ ImportFiles[files, ...] evaluates as Map[Import, files]
 [`InformationDataset`](InformationDataset)
 
 InformationDataset[ pattern ] gives usage information for functions matching the string pattern
+
+[`PacletInformationDataset`](PacletInformationDataset)
+
+PacletInformationDataset[paclet] returns paclet information as a dataset
 
 [`RandomGeoPosition`](RandomGeoPosition)
 
