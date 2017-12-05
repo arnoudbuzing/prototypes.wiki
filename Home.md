@@ -1,3 +1,7 @@
+[`AlphaChannelQ`](AlphaChannelQ)
+
+AlphaChannelQ[image] returns True if the image has an alpha channel
+
 [`CreateWikiDocumentation`](CreateWikiDocumentation)
 
 CreateWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
@@ -25,6 +29,10 @@ DirectorySize[dir] returns the byte count for 'dir' as a quantity
 [`GetFiles`](GetFiles)
 
 GetFiles[files] evaluates as Map[Get, files]
+
+[`Image3DCubeQ`](Image3DCubeQ)
+
+Image3DCubeQ[image] returns True if the image width, height, and depth are all equal
 
 [`ImageLandscapeQ`](ImageLandscapeQ)
 
