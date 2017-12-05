@@ -10,10 +10,6 @@ BuildPaclet[directory,context] builds a new version of the paclet in directory
 
 BuildWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
 
-[`CreateWikiDocumentation`](CreateWikiDocumentation)
-
-CreateWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
-
 [`DatasetImport`](DatasetImport)
 
 DatasetImport[file, ...] evaluates as Dataset[Import[ file, ...]]
