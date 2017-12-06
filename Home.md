@@ -38,6 +38,10 @@ GetFiles[files] evaluates as Map[Get, files]
 
 Image3DCubeQ[image] returns True if the image width, height, and depth are all equal
 
+[`ImageCropResize`](ImageCropResize)
+
+ImageCropResize[image, dims] crops and resize an image to the specified dimensions
+
 [`ImageLandscapeQ`](ImageLandscapeQ)
 
 ImageStrictlyPortraitQ[image] returns True if the image width is greater than or equal to the image height
@@ -81,6 +85,10 @@ RandomGeoPosition[] picks a random geo position
 [`SystemStringOpen`](SystemStringOpen)
 
 SystemStringOpen[string] determines the file format for 'string' and opens it with the default application
+
+[`URLHash`](URLHash)
+
+URLHash[url] gives the hash for the content stored at the url
 
 [`$ExtensionToFormat`]($ExtensionToFormat)
 
