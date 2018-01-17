@@ -4,11 +4,19 @@ AlphaChannelQ[image] returns True if the image has an alpha channel
 
 [`BuildPaclet`](BuildPaclet)
 
-BuildPaclet[directory,context] builds a new version of the paclet in directory
+BuildPaclet::usage
 
 [`BuildWikiDocumentation`](BuildWikiDocumentation)
 
 BuildWikiDocumentation[directory,context] creates wiki pages for the symbols in the given context
+
+[`By`](By)
+
+By[head, data, func] evaluates as head[Map[func,data]]
+
+[`CommonestBy`](CommonestBy)
+
+CommonestBy[data, func] computes the commonest value of 'data' by using 'func'
 
 [`DatasetImport`](DatasetImport)
 
@@ -74,6 +82,22 @@ ImportFiles[files, ...] evaluates as Map[Import, files]
 
 InformationDataset[ pattern ] gives usage information for functions matching the string pattern
 
+[`MaxBy`](MaxBy)
+
+MaxBy[data, func] computes the maximum value of 'data' by using 'func'
+
+[`MeanBy`](MeanBy)
+
+MeanBy[data, func] computes the mean of 'data' by using 'func'
+
+[`MedianBy`](MedianBy)
+
+MedianBy[data, func] computes the median of 'data' by using 'func'
+
+[`MinBy`](MinBy)
+
+MinBy[data, func] computes the minimum value of 'data' by using 'func'
+
 [`PacletInformationDataset`](PacletInformationDataset)
 
 PacletInformationDataset[paclet] returns paclet information as a dataset
@@ -82,13 +106,33 @@ PacletInformationDataset[paclet] returns paclet information as a dataset
 
 RandomGeoPosition[] picks a random geo position
 
+[`Rarest`](Rarest)
+
+Rarest[data] computes the rarest (least common) values of 'data'
+
+[`RarestBy`](RarestBy)
+
+RarestBy[data, func] computes the rarest (least common) values of 'data' by using 'func'
+
+[`StandardDeviationBy`](StandardDeviationBy)
+
+StandardDeviationBy[data, func] computes the standard deviation of 'data' by using 'func'
+
 [`SystemStringOpen`](SystemStringOpen)
 
 SystemStringOpen[string] determines the file format for 'string' and opens it with the default application
 
+[`ToStringFileName`](ToStringFileName)
+
+ToStringFileName[file] rewrites file as a classical string filename
+
 [`URLHash`](URLHash)
 
 URLHash[url] gives the hash for the content stored at the url
+
+[`VarianceBy`](VarianceBy)
+
+VarianceBy[data, func] computes the variance of 'data' by using 'func'
 
 [`$ExtensionToFormat`]($ExtensionToFormat)
 
