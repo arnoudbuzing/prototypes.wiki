@@ -2,9 +2,13 @@
 
 AlphaChannelQ[image] returns True if the image has an alpha channel
 
-[`BuildPaclet`](BuildPaclet)
+[`BoxSyntaxQ`](BoxSyntaxQ)
 
-BuildPaclet::usage
+BoxSyntaxQ[boxes] returns True if the gives boxes can be transformed into an expression without errors, and False otherwise
+
+[`BuildInfo`](BuildInfo)
+
+BuildInfo[] copies build information to the clipboard and returns a button which does the same copy operation
 
 [`BuildWikiDocumentation`](BuildWikiDocumentation)
 
@@ -82,6 +86,10 @@ ImportFiles[files, ...] evaluates as Map[Import, files]
 
 InformationDataset[ pattern ] gives usage information for functions matching the string pattern
 
+[`MakeString`](MakeString)
+
+MakeString[expr] turns the unevaluated form of 'expr' into an InputForm string
+
 [`MaxBy`](MaxBy)
 
 MaxBy[data, func] computes the maximum value of 'data' by using 'func'
@@ -118,6 +126,22 @@ RarestBy[data, func] computes the rarest (least common) values of 'data' by usin
 
 StandardDeviationBy[data, func] computes the standard deviation of 'data' by using 'func'
 
+[`StringFirst`](StringFirst)
+
+StringFirst[string] returns the first character of 'string'
+
+[`StringLast`](StringLast)
+
+StringLast[string] returns the last character of 'string'
+
+[`StringMost`](StringMost)
+
+StringMost[string] returns string with the last character removed
+
+[`StringRest`](StringRest)
+
+StringRest[string] returns string with the first character removed
+
 [`SystemStringOpen`](SystemStringOpen)
 
 SystemStringOpen[string] determines the file format for 'string' and opens it with the default application
@@ -125,6 +149,14 @@ SystemStringOpen[string] determines the file format for 'string' and opens it wi
 [`ToStringFileName`](ToStringFileName)
 
 ToStringFileName[file] rewrites file as a classical string filename
+
+[`Uniconize`](Uniconize)
+
+Uniconize[icon] turns IconizedObject icon and returns the associated expression
+
+[`UnmatchQ`](UnmatchQ)
+
+UnmatchQ[expr,form] is the same as Not[MatchQ[expr,form]]
 
 [`URLHash`](URLHash)
 
