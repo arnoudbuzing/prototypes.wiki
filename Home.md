@@ -2,6 +2,10 @@
 
 AlphaChannelQ[image] returns True if the image has an alpha channel
 
+[`Antepenultimate`](Antepenultimate)
+
+Antepenultimate[expr] gives Part[expr,-3]
+
 [`BoxSyntaxQ`](BoxSyntaxQ)
 
 BoxSyntaxQ[boxes] returns True if the gives boxes can be transformed into an expression without errors, and False otherwise
@@ -22,6 +26,14 @@ By[head, data, func] evaluates as head[Map[func,data]]
 
 CommonestBy[data, func] computes the commonest value of 'data' by using 'func'
 
+[`CreateGIFAnimation`](CreateGIFAnimation)
+
+CreateGIFAnimation[name,list] creates a GIF from 'list' and saves it in the Wolfram Cloud
+
+[`CreateNotebookIndex`](CreateNotebookIndex)
+
+CreateNotebookIndex[] creates a SearchIndexObject of all notebooks located in $InstallationDirectory
+
 [`DatasetImport`](DatasetImport)
 
 DatasetImport[file, ...] evaluates as Dataset[Import[ file, ...]]
@@ -41,6 +53,34 @@ DirectoryByteCount[dir] returns the byte count for directory 'dir'
 [`DirectorySize`](DirectorySize)
 
 DirectorySize[dir] returns the byte count for 'dir' as a quantity
+
+[`DockButton`](DockButton)
+
+DockButton[name] represents a button that can be added to the Prototype dock
+
+[`Eighth`](Eighth)
+
+Eighth[expr] gives Part[expr,8]
+
+[`ElapsedTime`](ElapsedTime)
+
+ElapsedTime[unit,expr] evaluates 'expr' and returns the elapsed time in the specified unit
+
+[`ExpressionEvaluate`](ExpressionEvaluate)
+
+ExpressionEvaluate[host,port,expr] evaluates 'expr' on the kernel listening at host:port
+
+[`ExpressionServer`](ExpressionServer)
+
+ExpressionServer[host,port] starts a Wolfram expression server on host:port
+
+[`Fifth`](Fifth)
+
+Fifth[expr] gives Part[expr,5]
+
+[`Fourth`](Fourth)
+
+Fourth[expr] gives Part[expr,4]
 
 [`GetFiles`](GetFiles)
 
@@ -106,9 +146,25 @@ MedianBy[data, func] computes the median of 'data' by using 'func'
 
 MinBy[data, func] computes the minimum value of 'data' by using 'func'
 
+[`NextToLast`](NextToLast)
+
+NextToLast[expr] gives Part[expr,-2]
+
+[`Ninth`](Ninth)
+
+Ninth[expr] gives Part[expr,9]
+
 [`PacletInformationDataset`](PacletInformationDataset)
 
 PacletInformationDataset[paclet] returns paclet information as a dataset
+
+[`Penultimate`](Penultimate)
+
+Penultimate[expr] gives Part[expr,-2]
+
+[`QuickSearch`](QuickSearch)
+
+QuickSearch[] provides a quick interactive way to search all notebooks under $InstallationDirectory. You need to run CreateNotebookIndex[] once before using this function
 
 [`RandomGeoPosition`](RandomGeoPosition)
 
@@ -121,6 +177,26 @@ Rarest[data] computes the rarest (least common) values of 'data'
 [`RarestBy`](RarestBy)
 
 RarestBy[data, func] computes the rarest (least common) values of 'data' by using 'func'
+
+[`ResourceObjectDataset`](ResourceObjectDataset)
+
+ResourceObjectDataset[objects] gives resource 'objects' as a dataset
+
+[`ResourceObjectManager`](ResourceObjectManager)
+
+ResourceObjectManager[objects] gives an interface to manage resource objects
+
+[`Second`](Second)
+
+Second[expr] gives Part[expr,2]
+
+[`Seventh`](Seventh)
+
+Seventh[expr] gives Part[expr,7]
+
+[`Sixth`](Sixth)
+
+Sixth[expr] gives Part[expr,6]
 
 [`StandardDeviationBy`](StandardDeviationBy)
 
@@ -146,9 +222,21 @@ StringRest[string] returns string with the first character removed
 
 SystemStringOpen[string] determines the file format for 'string' and opens it with the default application
 
+[`Tenth`](Tenth)
+
+Tenth[expr] gives Part[expr,10]
+
+[`Third`](Third)
+
+Third[expr] gives Part[expr,3]
+
 [`ToStringFileName`](ToStringFileName)
 
 ToStringFileName[file] rewrites file as a classical string filename
+
+[`Ultimate`](Ultimate)
+
+Ultimate[expr] gives Part[expr,-1]
 
 [`Uniconize`](Uniconize)
 
@@ -166,6 +254,14 @@ URLHash[url] gives the hash for the content stored at the url
 
 VarianceBy[data, func] computes the variance of 'data' by using 'func'
 
+[`$BuildInfo`]($BuildInfo)
+
+$BuildInfo gives build and version information as a textual string
+
+[`$DockButtons`]($DockButtons)
+
+$DockButtons is a list of defined dock buttons
+
 [`$ExtensionToFormat`]($ExtensionToFormat)
 
 $ExtensionToFormat associates file extensions with their format name
@@ -177,4 +273,8 @@ $FormatToExtension associates a file format with its list of supported file exte
 [`$InputDirectoryName`]($InputDirectoryName)
 
 $InputDirectoryName is the directory name for the current value of $InputFileName
+
+[`$LocalResourceObjects`]($LocalResourceObjects)
+
+$LocalResourceObjects gives the current local resource objects on your machine
 
