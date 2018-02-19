@@ -66,13 +66,13 @@ Eighth[expr] gives Part[expr,8]
 
 ElapsedTime[unit,expr] evaluates 'expr' and returns the elapsed time in the specified unit
 
-[`EvaluationRequest`](EvaluationRequest)
+[`ExpressionEvaluate`](ExpressionEvaluate)
 
-EvaluationRequest[host,port,expr] evaluates 'expr' on the kernel listening at host:port
+ExpressionEvaluate[host,port,expr] evaluates 'expr' on the kernel listening at host:port
 
-[`EvaluationServer`](EvaluationServer)
+[`ExpressionServer`](ExpressionServer)
 
-EvaluationServer[host,port] starts a Wolfram expression server on host:port
+ExpressionServer[host,port] starts a Wolfram expression server on host:port
 
 [`Fifth`](Fifth)
 
