@@ -22,9 +22,17 @@ BuildWikiDocumentation[directory,context] creates wiki pages for the symbols in 
 
 By[head, data, func] evaluates as head[Map[func,data]]
 
+[`ClickToCopy`](ClickToCopy)
+
+ClickToCopy[expr] gives a button which puts 'expr' on the clipboard when clicked
+
 [`CommonestBy`](CommonestBy)
 
 CommonestBy[data, func] computes the commonest value of 'data' by using 'func'
+
+[`CopyAsBitmap`](CopyAsBitmap)
+
+CopyAsBitmap[expr] copies 'expr' as a bitmap
 
 [`CreateGIFAnimation`](CreateGIFAnimation)
 
@@ -46,9 +54,17 @@ DatasetImportFiles[files, ...] evaluates as Map[Dataset, ImportFiles[files, ...]
 
 DatasetMap[func, expr] evaluates as Dataset[AssociationMap[func, expr]]
 
+[`DeletePersistentObjects`](DeletePersistentObjects)
+
+DeletePersistentObjects[] locates and permanently deletes all persistent objects on your local file system (this can not be undone)
+
 [`DirectoryByteCount`](DirectoryByteCount)
 
 DirectoryByteCount[dir] returns the byte count for directory 'dir'
+
+[`DirectoryFileList`](DirectoryFileList)
+
+DirectoryFileList[dir] returns all files under directory 'dir' and all its subdirectories
 
 [`DirectorySize`](DirectorySize)
 
@@ -66,13 +82,17 @@ Eighth[expr] gives Part[expr,8]
 
 ElapsedTime[unit,expr] evaluates 'expr' and returns the elapsed time in the specified unit
 
-[`ExpressionEvaluate`](ExpressionEvaluate)
+[`EvaluationRequest`](EvaluationRequest)
 
-ExpressionEvaluate[host,port,expr] evaluates 'expr' on the kernel listening at host:port
+EvaluationRequest[host,port,expr] evaluates 'expr' on the kernel listening at host:port
 
-[`ExpressionServer`](ExpressionServer)
+[`EvaluationServer`](EvaluationServer)
 
-ExpressionServer[host,port] starts a Wolfram expression server on host:port
+EvaluationServer[host,port] starts a Wolfram expression server on host:port
+
+[`EvaluationServerObject`](EvaluationServerObject)
+
+EvaluationServerObject[...] is the object for the given evaluation server
 
 [`Fifth`](Fifth)
 
