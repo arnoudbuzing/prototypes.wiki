@@ -22,6 +22,10 @@ BuildWikiDocumentation[directory,context] creates wiki pages for the symbols in 
 
 By[head, data, func] evaluates as head[Map[func,data]]
 
+[`CapitalizeSentences`](CapitalizeSentences)
+
+CapitalizeSentences[string] capitalizes sentences in the given 'string'
+
 [`ClickToCopy`](ClickToCopy)
 
 ClickToCopy[expr] gives a button which puts 'expr' on the clipboard when clicked
@@ -33,6 +37,14 @@ CommonestBy[data, func] computes the commonest value of 'data' by using 'func'
 [`CopyAsBitmap`](CopyAsBitmap)
 
 CopyAsBitmap[expr] copies 'expr' as a bitmap
+
+[`CreateDock`](CreateDock)
+
+CreateDock[] adds a dock with useful buttons to your notebook session
+
+[`CreateDockButton`](CreateDockButton)
+
+CreateDockButton[ assoc ] creates a new dock button from association 'assoc' and add it to $DockButtons
 
 [`CreateGIFAnimation`](CreateGIFAnimation)
 
@@ -82,17 +94,9 @@ Eighth[expr] gives Part[expr,8]
 
 ElapsedTime[unit,expr] evaluates 'expr' and returns the elapsed time in the specified unit
 
-[`EvaluationRequest`](EvaluationRequest)
+[`EntityPropertiesDataset`](EntityPropertiesDataset)
 
-EvaluationRequest[host,port,expr] evaluates 'expr' on the kernel listening at host:port
-
-[`EvaluationServer`](EvaluationServer)
-
-EvaluationServer[host,port] starts a Wolfram expression server on host:port
-
-[`EvaluationServerObject`](EvaluationServerObject)
-
-EvaluationServerObject[...] is the object for the given evaluation server
+EntityPropertiesDataset[entity] creates a dataset for the supported properties for 'entity'
 
 [`Fifth`](Fifth)
 
@@ -174,6 +178,10 @@ NextToLast[expr] gives Part[expr,-2]
 
 Ninth[expr] gives Part[expr,9]
 
+[`NotebookTranslate`](NotebookTranslate)
+
+NotebookTranslate[nb, lang] translates 'nb' to the specified language 'lang' using TextTranslation
+
 [`PacletInformationDataset`](PacletInformationDataset)
 
 PacletInformationDataset[paclet] returns paclet information as a dataset
@@ -205,6 +213,10 @@ ResourceObjectDataset[objects] gives resource 'objects' as a dataset
 [`ResourceObjectManager`](ResourceObjectManager)
 
 ResourceObjectManager[objects] gives an interface to manage resource objects
+
+[`RGBColor255`](RGBColor255)
+
+RGBColor[r,g,b] specifies color using RGB values from the range 0-255
 
 [`Second`](Second)
 
@@ -274,6 +286,14 @@ URLHash[url] gives the hash for the content stored at the url
 
 VarianceBy[data, func] computes the variance of 'data' by using 'func'
 
+[`WolframBeta`](WolframBeta)
+
+WolframBeta[input] translates 'input' to English, then calls WolframAlpha with the translation
+
+[`$AppDataDirectory`]($AppDataDirectory)
+
+$AppDataDirectory (Windows only) typically points to $HomeDirectory\AppData
+
 [`$BuildInfo`]($BuildInfo)
 
 $BuildInfo gives build and version information as a textual string
@@ -294,7 +314,19 @@ $FormatToExtension associates a file format with its list of supported file exte
 
 $InputDirectoryName is the directory name for the current value of $InputFileName
 
+[`$LocalAppDataDirectory`]($LocalAppDataDirectory)
+
+$LocalAppDataDirectory (Windows only) typically points to $HomeDirectory\AppData\Local
+
 [`$LocalResourceObjects`]($LocalResourceObjects)
 
 $LocalResourceObjects gives the current local resource objects on your machine
+
+[`$RoamingAppDataDirectory`]($RoamingAppDataDirectory)
+
+$RoamingAppDataDirectory (Windows only) typically points to $HomeDirectory\AppData\Roaming
+
+[`$UUIDStringPattern`]($UUIDStringPattern)
+
+$UUIDStringPattern will StringMatchQ a valid UUID
 
