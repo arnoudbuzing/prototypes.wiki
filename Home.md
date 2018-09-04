@@ -1,3 +1,11 @@
+[`AdjectiveQ`](AdjectiveQ)
+
+AdjectiveQ[word] gives True if 'word' is an adjective and False otherwise
+
+[`AdverbQ`](AdverbQ)
+
+AdverbQ[word] gives True if 'word' is an adverb and False otherwise
+
 [`AlphaChannelQ`](AlphaChannelQ)
 
 AlphaChannelQ[image] returns True if the image has an alpha channel
@@ -5,6 +13,10 @@ AlphaChannelQ[image] returns True if the image has an alpha channel
 [`Antepenultimate`](Antepenultimate)
 
 Antepenultimate[expr] gives Part[expr,-3]
+
+[`Antonyms`](Antonyms)
+
+Antonyms[word] gives the list of antonyms for 'word'
 
 [`BoxSyntaxQ`](BoxSyntaxQ)
 
@@ -25,6 +37,10 @@ By[head, data, func] evaluates as head[Map[func,data]]
 [`CapitalizeSentences`](CapitalizeSentences)
 
 CapitalizeSentences[string] capitalizes sentences in the given 'string'
+
+[`CaptureFromIPCamera`](CaptureFromIPCamera)
+
+CaptureFromIPCamera[ffmpeg,rtsp] captures a single image from 'rtsp' stream, using external 'ffmpeg' tool
 
 [`ClickToCopy`](ClickToCopy)
 
@@ -53,6 +69,10 @@ CreateGIFAnimation[name,list] creates a GIF from 'list' and saves it in the Wolf
 [`CreateNotebookIndex`](CreateNotebookIndex)
 
 CreateNotebookIndex[] creates a SearchIndexObject of all notebooks located in $InstallationDirectory
+
+[`CreateNotebookRenderAPI`](CreateNotebookRenderAPI)
+
+CreateNotebookRenderAPI[] creates the cloud api functions used by RenderOnlineNotebook
 
 [`DatasetImport`](DatasetImport)
 
@@ -102,9 +122,33 @@ EntityPropertiesDataset[entity] creates a dataset for the supported properties f
 
 Fifth[expr] gives Part[expr,5]
 
+[`FileJoin`](FileJoin)
+
+FileJoin[dir,file] combines binary part files in 'dir' into a single 'file'
+
+[`FilePartition`](FilePartition)
+
+FilePartition[file,size] partitions 'file' into chunks with the given 'size' and places them in a new directory
+
+[`FilePattern`](FilePattern)
+
+FilePattern is an option to FileJoin which specifies which files to include
+
+[`FileTranslate`](FileTranslate)
+
+FileTranslate[file,lang] translates 'file' to the specified langugage 'lang' using TextTranslation
+
+[`FormatDetect`](FormatDetect)
+
+FormatDetect[format,data] checks if 'data' (String/List/ByteArray) matches 'format' (PNG/JPG/GIF)
+
 [`Fourth`](Fourth)
 
 Fourth[expr] gives Part[expr,4]
+
+[`GeoService`](GeoService)
+
+GeoService[name] provides GeoServer 'name' for geographical functions. Use GeoService["Properties"] for a list. Use with GeoServer option.
 
 [`GetFiles`](GetFiles)
 
@@ -150,6 +194,10 @@ ImportFiles[files, ...] evaluates as Map[Import, files]
 
 InformationDataset[ pattern ] gives usage information for functions matching the string pattern
 
+[`LayeredGeoGraphics`](LayeredGeoGraphics)
+
+LayeredGeoGraphics[primitives,layers] creates a layered GeoGraphics map for the specified GeoService layers
+
 [`MakeString`](MakeString)
 
 MakeString[expr] turns the unevaluated form of 'expr' into an InputForm string
@@ -182,6 +230,10 @@ Ninth[expr] gives Part[expr,9]
 
 NotebookTranslate[nb, lang] translates 'nb' to the specified language 'lang' using TextTranslation
 
+[`NounQ`](NounQ)
+
+NounQ[word] gives True if 'word' is a noun and False otherwise
+
 [`PacletInformationDataset`](PacletInformationDataset)
 
 PacletInformationDataset[paclet] returns paclet information as a dataset
@@ -189,6 +241,10 @@ PacletInformationDataset[paclet] returns paclet information as a dataset
 [`Penultimate`](Penultimate)
 
 Penultimate[expr] gives Part[expr,-2]
+
+[`Prototype`](Prototype)
+
+Prototype["symbol"] modifies System 'symbol' in a custom way. The modified behavior is printed to the session
 
 [`QuickSearch`](QuickSearch)
 
@@ -198,6 +254,14 @@ QuickSearch[] provides a quick interactive way to search all notebooks under $In
 
 RandomGeoPosition[] picks a random geo position
 
+[`RandomRomanNumeral`](RandomRomanNumeral)
+
+RandomRomanNumeral[...] gives a random Roman numeral, using the same usage as RandomInteger
+
+[`RandomWikipediaData`](RandomWikipediaData)
+
+RandomWikipediaData[] gives a randomly selected Wikipedia article
+
 [`Rarest`](Rarest)
 
 Rarest[data] computes the rarest (least common) values of 'data'
@@ -205,6 +269,10 @@ Rarest[data] computes the rarest (least common) values of 'data'
 [`RarestBy`](RarestBy)
 
 RarestBy[data, func] computes the rarest (least common) values of 'data' by using 'func'
+
+[`RenderOnlineNotebook`](RenderOnlineNotebook)
+
+RenderOnlineNotebook[url] reads 'url' and opens a private editable copy
 
 [`ResourceObjectDataset`](ResourceObjectDataset)
 
@@ -234,9 +302,25 @@ Sixth[expr] gives Part[expr,6]
 
 StandardDeviationBy[data, func] computes the standard deviation of 'data' by using 'func'
 
+[`StringComplement`](StringComplement)
+
+StringComplement[s1,s2] gives the string containing characters in 's1' but not in 's2'
+
+[`StringDisjointQ`](StringDisjointQ)
+
+StringDisjointQ[s1,s2] gives True if 's1' and 's2' have no characters in common and False otherwise
+
 [`StringFirst`](StringFirst)
 
 StringFirst[string] returns the first character of 'string'
+
+[`StringIntersectingQ`](StringIntersectingQ)
+
+StringIntersectingQ[s1,s2] gives True if 's1' and 's2' have characters in common and False otherwise
+
+[`StringIntersection`](StringIntersection)
+
+StringIntersection[s1,s2] gives a string containing only the characters that are both in 's1' and 's2'
 
 [`StringLast`](StringLast)
 
@@ -249,6 +333,22 @@ StringMost[string] returns string with the last character removed
 [`StringRest`](StringRest)
 
 StringRest[string] returns string with the first character removed
+
+[`StringSort`](StringSort)
+
+StringSort[s1] gives a sorted string of the characters in 's1'
+
+[`StringSwap`](StringSwap)
+
+StringSwap[string, a \[TwoWayRule] b] swaps 'a' and 'b' in 'string'
+
+[`StringUnion`](StringUnion)
+
+StringUnion[s1,s2] gives the string of characters in either 's1' or 's2'
+
+[`Synonyms`](Synonyms)
+
+Synonyms[word] gives the list of synonyms for 'word'
 
 [`SystemStringOpen`](SystemStringOpen)
 
@@ -265,6 +365,10 @@ Third[expr] gives Part[expr,3]
 [`ToStringFileName`](ToStringFileName)
 
 ToStringFileName[file] rewrites file as a classical string filename
+
+[`TranslationCell`](TranslationCell)
+
+TranslationCell[text,lang] prints a "Text" cell containing 'text' with an attached button which lets you toggle between English and language 'lang'
 
 [`Ultimate`](Ultimate)
 
@@ -285,6 +389,10 @@ URLHash[url] gives the hash for the content stored at the url
 [`VarianceBy`](VarianceBy)
 
 VarianceBy[data, func] computes the variance of 'data' by using 'func'
+
+[`VerbQ`](VerbQ)
+
+VerbQ[word] gives True if 'word' is a verb and False otherwise
 
 [`WolframBeta`](WolframBeta)
 
